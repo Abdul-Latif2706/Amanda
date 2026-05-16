@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>AMANDA GARBRAH</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+
+<header class="navbar">
+
+  <div class="logo-area">
+
+    <img src="images/logo.jpeg" alt="AMANDA GARBRAH Logo" class="logo-img">
+
+    <div class="logo">
+      AMANDA GARBRAH
+    </div>
+
+  </div>
+
+  <nav class="nav-links">
+  <a href="#shop">SHOP</a>
+  <a href="#about">ABOUT</a>
+</nav>
+
+  <div class="nav-icons">
+
+    <select class="currency">
+      <option>USD</option>
+      <option>GHS</option>
+      <option>EUR</option>
+      <option>GBP</option>
+    </select>
+
+    <div class="bag-icon" id="cart-icon">
+
+  <i class="fa-solid fa-bag-shopping"></i>
+
+  <span id="cart-count">0</span>
+
+</div>
+
+
+
+
+</header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <!-- LEFT -->
+
+    <div class="hero-left">
+
+      <img src="images/model1.jpeg" alt="African Fashion">
+
+      <div class="overlay"></div>
+
+      <div class="hero-content">
+
+        <p class="mini-text">
+          PROUDLY MADE IN GHANA
+        </p>
+
+        <h1>
+          Authentic <br>
+          African Style
+        </h1>
+
+        <p class="hero-description">
+          We deal in authentic ready to wear clothing. This brand offers quality yet affordable ready to wear clothing for Ghanaian and international clients.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#shop" class="btn btn-light">
+            SHOP NOW
+          </a>
+
+          <a href="https://wa.me/233548648627" class="btn btn-outline">
+            WHATSAPP US
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="hero-right">
+
+      <img src="images/model2.jpeg" alt="African Lifestyle">
+
+    </div>
+
+  </section>
+
+ <section class="about" id="about">
+
+  <div class="about-grid">
+
+    <div class="about-image">
+      <img src="images/logo.jpeg" alt="">
+    </div>
+
+    <div class="about-text">
+
+      <p class="section-subtitle">
+        ABOUT US
+      </p>
+
+      <h2>
+        Luxury Ready-To-Wear African Fashion
+      </h2>
+
+      <p>
+        Amanda Garbrah Couture is a contemporary fashion brand offering stylish clothing and accessories curated for confident, modern women.
+      </p>
+
+      <p>
+        We focus on quality, trend-driven pieces designed to elevate everyday style.
+      </p>
+
+      <a href="#" class="dark-btn">
+        EXPLORE MORE
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- PRODUCTS -->
+
+<section class="products" id="shop">
+
+  <div class="container">
+
+    <div class="section-title">
+
+      <p class="mini-text">
+        OUR COLLECTIONS
+      </p>
+
+      <h2>
+        Featured Products
+      </h2>
+
+    </div>
+
+    <!-- SEARCH BAR -->
+
+    <div class="product-search">
+
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search products..."
+      >
+
+      <button id="searchBtn">
+        SEARCH
+      </button>
+
+    </div>
+
+    <!-- PRODUCT GRID -->
+
+    <div class="product-grid">
+
+      <!-- PRODUCT 1 -->
+
+      <div class="product-card">
+
+        <div class="product-image">
+          <img src="images/BouBou.jpeg" alt="">
+        </div>
+
+        <div class="product-content">
+
+          <h3>Boubous</h3>
+
+          <div class="product-price">
+            GHS 350
+          </div>
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <div class="product-buttons">
+
+            <button 
+            class="small-btn add-to-cart"
+            data-name="Boubous"
+            data-price="850"
+            data-image="images/Boubou.jpeg"
+>
+           ADD TO CART
+           </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 2 -->
+
+      <div class="product-card">
+
+        <div class="product-image">
+          <img src="images/about.jpeg" alt="">
+        </div>
+
+        <div class="product-content">
+
+          <h3>Two Piece African Wear</h3>
+
+          <div class="product-price">
+            GHS 120
+          </div>
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <div class="product-buttons">
+
+            <button 
+            class="small-btn add-to-cart"
+            data-name="Two Piece African Wear"
+            data-price="120"
+            data-image="images/about.jpeg"
+>
+            ADD TO CART
+           </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 3 -->
+
+      <div class="product-card">
+
+        <div class="product-gallery">
+
+          <img 
+            src="images/AfricanBag1.jpeg" 
+            class="main-product-image" 
+            id="bagMainImage"
+          >
+
+          <div class="thumbnail-images">
+
+            <img src="images/AfricanBag1.jpeg" onclick="changeBagImage(this)">
+            <img src="images/AfricanBag2.jpeg" onclick="changeBagImage(this)">
+            <img src="images/AfricanBag3.jpeg" onclick="changeBagImage(this)">
+            <img src="images/AfricanBag4.jpeg" onclick="changeBagImage(this)">
+
+          </div>
+
+        </div>
+
+        <div class="product-content">
+
+          <h3>African Bags</h3>
+
+          <div class="product-price">
+            GHS 75
+          </div>
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <div class="product-buttons">
+
+            <button 
+           class="small-btn add-to-cart"
+           data-name="African Bags"
+           data-price="75"
+           data-image="images/AfricanBag1.jpeg"
+>
+           ADD TO CART
+           </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 4 -->
+
+      <div class="product-card">
+
+        <div class="product-image">
+          <img src="images/FloralDresses.jpeg" alt="">
+        </div>
+
+        <div class="product-content">
+
+          <h3>Floral Dresses</h3>
+
+          <div class="product-price">
+            GHS 300 & 200
+          </div>
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <div class="product-buttons">
+
+            <button 
+            class="small-btn add-to-cart"
+            data-name="Floral Dresses"
+            data-price="95"
+            data-image="images/FloralDress.jpeg"
+>
+           ADD TO CART
+          </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 5 -->
+
+      <div class="product-card">
+
+        <div class="product-image">
+          <img src="images/AfricanPrintPalazzo.jpeg" alt="">
+        </div>
+
+        <div class="product-content">
+
+          <h3>African Print Palazzo</h3>
+
+          <div class="product-price">
+            GHS 150
+          </div>
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <div class="product-buttons">
+
+            <button 
+            class="small-btn add-to-cart"
+            data-name="African Print Palazzo"
+            data-price="650"
+            data-image="images/AfricanPrintPalazzo.jpeg"
+>
+            ADD TO CART
+           </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 6 -->
+
+      <div class="product-card">
+
+        <div class="product-image">
+          <img src="images/AfricanPrintCropTop.jpeg" alt="">
+        </div>
+
+        <div class="product-content">
+
+          <h3>African Print Crop Tops</h3>
+
+          <div class="product-price">
+            GHS 400
+          </div>
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <div class="product-buttons">
+
+            <button 
+            class="small-btn add-to-cart"
+            data-name="African Print Crop Tops"
+            data-price="400"
+            data-image="images/AfricanPrintCropTop.jpeg"
+>
+            ADD TO CART
+           </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- PAYMENT -->
+
+  <section class="payment-section">
+
+  <div class="payment-container">
+
+    <div class="payment-text">
+      <small>PAYMENT OPTIONS</small>
+
+      <h2>Secure Payments With Paystack</h2>
+
+      <p>
+        Pay confidently with secure and seamless checkout options.
+        We accept card payments, bank transfers and mobile money.
+      </p>
+
+      <div class="payment-methods">
+
+        <div class="payment-card">
+          <i>💳</i>
+          <h4>Card Payments</h4>
+          <span>Visa • Mastercard</span>
+        </div>
+
+        <div class="payment-card">
+          <i>🏦</i>
+          <h4>Bank Transfer</h4>
+          <span>Fast & secure</span>
+        </div>
+
+        <div class="payment-card">
+          <i>📱</i>
+          <h4>MoMo Payments</h4>
+          <span>MTN • Telecel • AirtelTigo</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="payment-image">
+      <img src="images/payment.jpg" alt="">
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- REVIEWS -->
+
+  <section class="reviews" id="reviews">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <p class="mini-text">
+          CUSTOMER REVIEWS
+        </p>
+
+        <h2>
+          What Our Clients Say
+        </h2>
+
+      </div>
+
+      <div class="review-grid">
+
+        <div class="review-card">
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <p>
+            Absolutely beautiful quality. My order arrived perfectly and the fabric feels luxurious.
+          </p>
+
+          <h4>
+            — Ama, Ghana
+          </h4>
+
+        </div>
+
+        <div class="review-card">
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <p>
+            Elegant African fashion with premium finishing. I love every piece I bought.
+          </p>
+
+          <h4>
+            — Sophia, UK
+          </h4>
+
+        </div>
+
+        <div class="review-card">
+
+          <div class="ratings">
+            ★★★★★
+          </div>
+
+          <p>
+            Fast delivery and amazing customer service. Highly recommended.
+          </p>
+
+          <h4>
+            — Linda, USA
+          </h4>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+ <!-- POLICY -->
+
+<section class="policy">
+
+  <div class="container">
+
+    <div class="policy-box">
+
+      <p class="policy-subtitle">
+        OUR STORE POLICY
+      </p>
+
+      <h2>
+        Refunds & Exchanges
+      </h2>
+
+      <p class="policy-intro">
+        At Amanda Garbrah Couture, customer satisfaction is very important to us.
+        Please read our policy carefully before making a purchase.
+      </p>
+
+      <div class="policy-grid">
+
+        <!-- REFUNDS -->
+
+        <div class="policy-card">
+
+          <h3>
+            REFUNDS
+          </h3>
+
+          <p>
+            A refund can be made under the following conditions:
+          </p>
+
+          <ul>
+            <li>A defected item was delivered</li>
+            <li>Paid for an already sold out item</li>
+            <li>A mix up in your order</li>
+          </ul>
+
+        </div>
+
+        <!-- EXCHANGES -->
+
+        <div class="policy-card">
+
+          <h3>
+            EXCHANGES
+          </h3>
+
+          <p>
+            Exchanges are accepted only under these conditions:
+          </p>
+
+          <ul>
+            <li>Requests must be made within 24 hours of purchase</li>
+            <li>Items must be unused, unwashed, unstained and in original condition</li>
+            <li>Original tags must be attached</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+      <div class="policy-note">
+
+        <p>
+          Any item received outside the criteria stated above will not be eligible for a return or exchange.
+        </p>
+
+        <p>
+          For a swift and seamless process, please ensure that your return meets all stated terms and conditions.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- CONTACT -->
+
+  <section class="contact" id="contact">
+
+    <div class="container">
+
+      <div class="contact-wrapper">
+
+        <div class="contact-box">
+
+          <h3>
+            CONTACT US
+          </h3>
+
+          <p>
+            Email: info@amandagarbrah.com
+          </p>
+
+          <p>
+            Phone: +233 54 864 8627
+          </p>
+
+          <p>
+            Accra, Ghana
+          </p>
+
+        </div>
+
+        <div class="contact-box">
+
+          <h3>
+            PLACE ORDERS DIRECTLY
+          </h3>
+
+          <p>
+            Click below to order directly on WhatsApp.
+          </p>
+
+          <a href="https://wa.me/233548648627" class="btn btn-dark">
+            WHATSAPP ORDER
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 AMANDA GARBRAH — PROUDLY MADE IN GHANA
+    </p>
+
+  </footer>
+
+
+  <!-- CART SIDEBAR -->
+
+<div class="cart-sidebar" id="cart-sidebar">
+
+  <div class="cart-header">
+
+    <h2>Your Cart</h2>
+
+    <span id="close-cart">✖</span>
+
+  </div>
+
+  <div class="cart-items" id="cart-items">
+
+  </div>
+
+  <div class="cart-footer">
+
+    <h3>
+      Total: GHS <span id="cart-total">0</span>
+    </h3>
+
+    <button class="checkout-btn">
+      CHECKOUT
+    </button>
+
+  </div>
+
+</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
